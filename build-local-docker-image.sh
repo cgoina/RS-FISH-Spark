@@ -3,7 +3,7 @@
 what=$1
 shift
 
-GIT_HASH=bcbe2c7
+GIT_HASH=b26d39c
 
 echo "Build RS-FISH:${GIT_HASH}"
 
